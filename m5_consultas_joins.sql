@@ -1,0 +1,1 @@
+-- Consulta 1 — Vista base del proyecto (INNER JOIN)
